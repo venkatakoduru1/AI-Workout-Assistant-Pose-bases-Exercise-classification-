@@ -1,0 +1,147 @@
+{
+  "model": "LSTMClassifier",
+  "modality": "angles",
+  "sequence_length": 100,
+  "feature_dim": 9,
+  "num_classes": 10,
+  "classes": [
+    "armraise",
+    "bicyclecrunch",
+    "birddog",
+    "curl",
+    "fly",
+    "legraise",
+    "overheadpress",
+    "pushup",
+    "squat",
+    "superman"
+  ],
+  "accuracy": 0.06,
+  "balanced_accuracy": 0.06000000000000001,
+  "confusion_matrix": [
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ]
+  ],
+  "notes": [
+    "Trained on sequence data (N,T,D) with fixed T=100 frames per rep.",
+    "Labels encoded via LabelEncoder fit on train."
+  ]
+}

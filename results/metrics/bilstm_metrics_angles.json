@@ -1,0 +1,153 @@
+{
+  "model": "BiLSTMPooledClassifier",
+  "modality": "angles",
+  "features": [
+    "angles",
+    "d_angles",
+    "dd_angles"
+  ],
+  "sequence_length": 100,
+  "feature_dim": 27,
+  "num_classes": 10,
+  "classes": [
+    "armraise",
+    "bicyclecrunch",
+    "birddog",
+    "curl",
+    "fly",
+    "legraise",
+    "overheadpress",
+    "pushup",
+    "squat",
+    "superman"
+  ],
+  "accuracy": 0.16,
+  "balanced_accuracy": 0.25,
+  "confusion_matrix": [
+    [
+      0,
+      2,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "notes": [
+    "Added motion features (1st/2nd temporal derivatives).",
+    "Standardized features using training-set frame statistics.",
+    "BiLSTM with temporal mean pooling; selected best checkpoint by val balanced accuracy."
+  ]
+}
